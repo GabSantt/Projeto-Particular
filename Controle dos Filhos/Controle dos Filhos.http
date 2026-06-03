@@ -1,0 +1,11 @@
+@Controle_dos_Filhos_HostAddress = http://localhost:5078
+
+GET {{Controle_dos_Filhos_HostAddress}}/weatherforecast/
+Accept: application/json
+
+GET    /api/filhos
+GET    /api/filhos/1
+POST   /api/filhos
+PUT    /api/filhos/1
+DELETE /api/filhos/1
+###
