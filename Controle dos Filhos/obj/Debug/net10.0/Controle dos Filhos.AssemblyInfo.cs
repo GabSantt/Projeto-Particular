@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Controle dos Filhos")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+0832f9a3588cdfcde9b60dc47fb1cf9d2b1c0c97")]
 [assembly: System.Reflection.AssemblyProductAttribute("Controle dos Filhos")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Controle dos Filhos")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
